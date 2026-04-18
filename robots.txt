@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Block admin/private pages from being indexed
+Disallow: /admin/
+Disallow: /student-login
+Disallow: /teacher-login
+Disallow: /dashboard/
+
+# Sitemap location
+Sitemap: https://mehwishonline.institute/sitemap.xml
