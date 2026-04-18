@@ -1,2 +1,4 @@
-echo .env >> .gitignore
-echo secret.py >> .gitignore
+.env
+secret.py
+node_modules/
+__pycache__/
